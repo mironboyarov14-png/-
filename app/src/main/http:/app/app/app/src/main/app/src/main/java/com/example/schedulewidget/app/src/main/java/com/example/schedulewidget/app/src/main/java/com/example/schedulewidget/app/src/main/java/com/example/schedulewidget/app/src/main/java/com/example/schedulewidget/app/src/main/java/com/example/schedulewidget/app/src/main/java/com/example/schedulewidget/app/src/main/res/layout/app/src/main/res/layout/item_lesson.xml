@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_card"
+    android:padding="8dp"
+    android:layout_marginBottom="6dp"
+    android:gravity="center_vertical">
+
+    <EditText
+        android:id="@+id/et_num"
+        android:layout_width="28dp"
+        android:layout_height="wrap_content"
+        android:textColor="#4A6CF7"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:background="@null"
+        android:gravity="center" />
+
+    <EditText
+        android:id="@+id/et_time"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:textColor="#8A93A6"
+        android:textSize="11sp"
+        android:background="@null"
+        android:gravity="center" />
+
+    <EditText
+        android:id="@+id/et_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.4"
+        android:hint="Предмет"
+        android:textColorHint="#5A6273"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:background="@null"
+        android:paddingStart="6dp"
+        android:paddingEnd="4dp" />
+
+    <EditText
+        android:id="@+id/et_teacher"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="Учитель"
+        android:textColorHint="#5A6273"
+        android:textColor="#C5CCDA"
+        android:textSize="11sp"
+        android:background="@null"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp" />
+
+    <EditText
+        android:id="@+id/et_room"
+        android:layout_width="52dp"
+        android:layout_height="wrap_content"
+        android:hint="Каб."
+        android:textColorHint="#5A6273"
+        android:textColor="#C5CCDA"
+        android:textSize="11sp"
+        android:background="@null"
+        android:gravity="center" />
+</LinearLayout>
